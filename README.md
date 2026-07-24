@@ -2,6 +2,10 @@
 
 Common methods for writing SFO Museum (Who's On First) documents with `whosonfirst/go-writer.Writer` instances.
 
+## Deprecation Notice
+
+This package has been deprecated. Please use [sfomuseum/go-sfomuseum/writer](https://github.com/sfomuseum/go-sfomuseum) instead.
+
 ## Documentation
 
 [![Go Reference](https://pkg.go.dev/badge/github.com/sfomuseum/go-sfomuseum-writer.svg)](https://pkg.go.dev/github.com/sfomuseum/go-sfomuseum-writer)
